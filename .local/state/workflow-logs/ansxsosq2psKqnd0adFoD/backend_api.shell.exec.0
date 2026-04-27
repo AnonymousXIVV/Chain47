@@ -1,0 +1,116 @@
+Applied migrations: 7
+Current schema version: 7
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+[Mon Apr 27 07:28:52 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Mon Apr 27 07:28:52 2026] 127.0.0.1:56912 Accepted
+[Mon Apr 27 07:28:52 2026] 127.0.0.1:56912 [404]: GET /
+[Mon Apr 27 07:28:52 2026] 127.0.0.1:56912 Closing
+[Mon Apr 27 07:28:58 2026] 127.0.0.1:57180 Accepted
+[Mon Apr 27 07:28:58 2026] 127.0.0.1:57180 [404]: GET /favicon.ico
+[Mon Apr 27 07:28:58 2026] 127.0.0.1:57180 Closing
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47532 Accepted
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47532 [503]: GET /api/health
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47532 Closing
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47536 Accepted
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47536 [201]: POST /api/client/register
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47536 Closing
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47550 Accepted
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47550 [200]: POST /api/client/password/reset-request
+[Mon Apr 27 07:29:10 2026] 127.0.0.1:47550 Closing
+[Mon Apr 27 07:29:27 2026] 127.0.0.1:46708 Accepted
+[Mon Apr 27 07:29:27 2026] 127.0.0.1:46708 [201]: POST /api/client/register
+[Mon Apr 27 07:29:27 2026] 127.0.0.1:46708 Closing
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46724 Accepted
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46724 [401]: GET /api/client/me
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46724 Closing
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46732 Accepted
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46732 [400]: POST /api/client/email/verify
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46732 Closing
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46746 Accepted
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46746 [401]: GET /api/client/me
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46746 Closing
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46754 Accepted
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46754 [200]: POST /api/client/password/reset-request
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46754 Closing
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46756 Accepted
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46756 [400]: POST /api/client/password/reset
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46756 Closing
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46758 Accepted
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46758 [401]: GET /api/client/me
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46758 Closing
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46772 Accepted
+[Mon Apr 27 07:29:28 2026] 127.0.0.1:46772 [401]: POST /api/client/login
+[Mon Apr 27 07:29:29 2026] 127.0.0.1:46772 Closing
+[Mon Apr 27 07:29:45 2026] 127.0.0.1:56392 Accepted
+[Mon Apr 27 07:29:45 2026] 127.0.0.1:56392 [201]: POST /api/client/register
+[Mon Apr 27 07:29:45 2026] 127.0.0.1:56392 Closing
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56408 Accepted
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56408 [200]: GET /api/client/me
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56408 Closing
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56412 Accepted
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56412 [200]: POST /api/client/email/verify
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56412 Closing
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56422 Accepted
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56422 [200]: GET /api/client/me
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56422 Closing
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56424 Accepted
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56424 [200]: POST /api/client/password/reset-request
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56424 Closing
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56432 Accepted
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56432 [200]: POST /api/client/password/reset
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56432 Closing
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56448 Accepted
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56448 [401]: GET /api/client/me
+[Mon Apr 27 07:29:46 2026] 127.0.0.1:56448 Closing
+[Mon Apr 27 07:29:47 2026] 127.0.0.1:56462 Accepted
+[Mon Apr 27 07:29:47 2026] 127.0.0.1:56462 [200]: POST /api/client/login
+[Mon Apr 27 07:29:47 2026] 127.0.0.1:56462 Closing
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37046 Accepted
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37046 [401]: POST /api/admin/login
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37046 Closing
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37062 Accepted
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37062 [401]: GET /api/admin/notifications?limit=3
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37062 Closing
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37074 Accepted
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37074 [401]: GET /api/admin/users?limit=2&include_deleted=1
+[Mon Apr 27 07:30:02 2026] 127.0.0.1:37074 Closing
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37078 Accepted
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37078 [401]: POST /api/admin/login
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37078 Closing
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37092 Accepted
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37092 [401]: POST /api/admin/notifications/read-all
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37092 Closing
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37098 Accepted
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37098 [401]: POST /api/admin/notifications/read-all
+[Mon Apr 27 07:30:03 2026] 127.0.0.1:37098 Closing
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60026 Accepted
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60026 [200]: POST /api/admin/login
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60026 Closing
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60038 Accepted
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60038 [200]: GET /api/admin/notifications?limit=3
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60038 Closing
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60054 Accepted
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60054 [200]: GET /api/admin/users?limit=2&include_deleted=1
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60054 Closing
+[Mon Apr 27 07:31:00 2026] 127.0.0.1:60056 Accepted
+[Mon Apr 27 07:31:01 2026] 127.0.0.1:60056 [200]: POST /api/admin/login
+[Mon Apr 27 07:31:01 2026] 127.0.0.1:60056 Closing
+[Mon Apr 27 07:31:01 2026] 127.0.0.1:60072 Accepted
+[Mon Apr 27 07:31:01 2026] 127.0.0.1:60072 [403]: POST /api/admin/notifications/read-all
+[Mon Apr 27 07:31:01 2026] 127.0.0.1:60072 Closing
+[Mon Apr 27 07:31:01 2026] 127.0.0.1:60080 Accepted
+[Mon Apr 27 07:31:01 2026] 127.0.0.1:60080 [200]: POST /api/admin/notifications/read-all
+[Mon Apr 27 07:31:01 2026] 127.0.0.1:60080 Closing
+[Mon Apr 27 08:56:53 2026] 127.0.0.1:59726 Accepted
+[Mon Apr 27 08:56:53 2026] 127.0.0.1:59726 [200]: GET /api/client/me
+[Mon Apr 27 08:56:53 2026] 127.0.0.1:59726 Closing
+[Mon Apr 27 08:56:53 2026] 127.0.0.1:59738 Accepted
+[Mon Apr 27 08:56:53 2026] 127.0.0.1:59738 [200]: GET /api/client/me
+[Mon Apr 27 08:56:53 2026] 127.0.0.1:59738 Closing

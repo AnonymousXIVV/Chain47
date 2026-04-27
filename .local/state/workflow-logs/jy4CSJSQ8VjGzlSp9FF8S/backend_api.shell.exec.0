@@ -1,0 +1,44 @@
+Applied migrations: (none)
+Current schema version: 7
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+[Mon Apr 27 15:49:03 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Mon Apr 27 15:49:16 2026] 127.0.0.1:40262 Accepted
+[Mon Apr 27 15:49:16 2026] 127.0.0.1:40262 [401]: GET /api/client/me
+[Mon Apr 27 15:49:16 2026] 127.0.0.1:40262 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40278 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40278 [401]: GET /api/client/transactions?limit=100
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40278 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40290 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40290 [401]: GET /api/client/cards
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40290 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40300 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40316 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40300 [401]: GET /api/client/notifications
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40300 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40316 [401]: GET /api/client/me
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40316 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40332 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40332 [401]: GET /api/client/transactions?limit=100
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40332 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40340 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40340 [401]: GET /api/client/cards
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40340 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40354 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40354 [401]: GET /api/client/notifications
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40354 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40366 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40366 [401]: GET /api/client/transactions?limit=100
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40366 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40368 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40376 Accepted
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40368 [401]: GET /api/client/notifications
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40368 Closing
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40376 [401]: GET /api/client/cards
+[Mon Apr 27 15:49:17 2026] 127.0.0.1:40376 Closing

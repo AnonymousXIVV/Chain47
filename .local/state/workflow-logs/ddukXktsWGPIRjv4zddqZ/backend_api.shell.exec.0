@@ -1,0 +1,227 @@
+Applied migrations: (none)
+Current schema version: 7
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+[Mon Apr 27 17:44:17 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Mon Apr 27 17:47:43 2026] 127.0.0.1:54936 Accepted
+[Mon Apr 27 17:47:43 2026] 127.0.0.1:54936 [200]: POST /api/admin/login
+[Mon Apr 27 17:47:43 2026] 127.0.0.1:54936 Closing
+[Mon Apr 27 17:47:52 2026] 127.0.0.1:52176 Accepted
+[Mon Apr 27 17:47:52 2026] 127.0.0.1:52176 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:47:52 2026] 127.0.0.1:52176 Closing
+[Mon Apr 27 17:47:52 2026] 127.0.0.1:52186 Accepted
+[Mon Apr 27 17:47:52 2026] 127.0.0.1:52186 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:47:52 2026] 127.0.0.1:52186 Closing
+[Mon Apr 27 17:48:04 2026] 127.0.0.1:48662 Accepted
+[Mon Apr 27 17:48:04 2026] 127.0.0.1:48662 [401]: POST /api/client/login
+[Mon Apr 27 17:48:04 2026] 127.0.0.1:48662 Closing
+[Mon Apr 27 17:54:59 2026] 127.0.0.1:34598 Accepted
+[Mon Apr 27 17:54:59 2026] 127.0.0.1:34598 [200]: GET /api/admin/me
+[Mon Apr 27 17:54:59 2026] 127.0.0.1:34598 Closing
+[Mon Apr 27 17:54:59 2026] 127.0.0.1:34612 Accepted
+[Mon Apr 27 17:54:59 2026] 127.0.0.1:34612 [200]: GET /api/admin/offices
+[Mon Apr 27 17:54:59 2026] 127.0.0.1:34612 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34618 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34618 [200]: GET /api/admin/teams
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34618 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34620 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34620 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34620 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34632 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34632 [200]: GET /api/admin/staff
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34632 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34648 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34648 [200]: GET /api/admin/me
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34648 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34664 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34664 [200]: GET /api/admin/offices
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34664 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34674 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34674 [200]: GET /api/admin/teams
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34674 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34684 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34684 [200]: GET /api/admin/staff
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34684 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34686 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34686 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34686 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34690 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34690 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34690 Closing
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34692 Accepted
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34692 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 17:55:00 2026] 127.0.0.1:34692 Closing
+[Mon Apr 27 17:55:33 2026] 127.0.0.1:51684 Accepted
+[Mon Apr 27 17:55:33 2026] 127.0.0.1:51684 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:55:33 2026] 127.0.0.1:51684 Closing
+[Mon Apr 27 17:55:33 2026] 127.0.0.1:51690 Accepted
+[Mon Apr 27 17:55:33 2026] 127.0.0.1:51690 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:55:33 2026] 127.0.0.1:51690 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57700 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57708 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57700 [200]: GET /api/admin/me
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57700 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57718 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57708 [200]: GET /api/admin/teams
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57708 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57726 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57718 [200]: GET /api/admin/offices
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57718 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57730 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57726 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57726 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57730 [200]: GET /api/admin/staff
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57730 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57740 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57740 [200]: GET /api/admin/offices
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57740 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57756 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57756 [200]: GET /api/admin/me
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57756 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57772 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57782 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57772 [200]: GET /api/admin/staff
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57772 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57796 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57782 [200]: GET /api/admin/teams
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57782 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57804 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57796 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57796 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57804 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57804 Closing
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57810 Accepted
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57810 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 17:56:46 2026] 127.0.0.1:57810 Closing
+[Mon Apr 27 17:56:52 2026] 127.0.0.1:57826 Accepted
+[Mon Apr 27 17:56:52 2026] 127.0.0.1:57826 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:56:52 2026] 127.0.0.1:57826 Closing
+[Mon Apr 27 17:56:52 2026] 127.0.0.1:57840 Accepted
+[Mon Apr 27 17:56:52 2026] 127.0.0.1:57840 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:56:52 2026] 127.0.0.1:57840 Closing
+[Mon Apr 27 17:57:06 2026] 127.0.0.1:49350 Accepted
+[Mon Apr 27 17:57:06 2026] 127.0.0.1:49350 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:57:06 2026] 127.0.0.1:49350 Closing
+[Mon Apr 27 17:57:06 2026] 127.0.0.1:49366 Accepted
+[Mon Apr 27 17:57:06 2026] 127.0.0.1:49366 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:57:06 2026] 127.0.0.1:49366 Closing
+[Mon Apr 27 17:57:18 2026] 127.0.0.1:55540 Accepted
+[Mon Apr 27 17:57:18 2026] 127.0.0.1:55540 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:57:18 2026] 127.0.0.1:55540 Closing
+[Mon Apr 27 17:57:18 2026] 127.0.0.1:55544 Accepted
+[Mon Apr 27 17:57:18 2026] 127.0.0.1:55544 [200]: GET /api/admin/users?limit=200&offset=0&kyc_status=Under+Review
+[Mon Apr 27 17:57:18 2026] 127.0.0.1:55544 Closing
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55920 Accepted
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55924 Accepted
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55920 [200]: GET /api/admin/me
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55920 Closing
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55926 Accepted
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55924 [200]: GET /api/admin/offices
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55924 Closing
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55942 Accepted
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55926 [200]: GET /api/admin/teams
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55926 Closing
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55956 Accepted
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55942 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55942 Closing
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55956 [200]: GET /api/admin/staff
+[Mon Apr 27 17:58:00 2026] 127.0.0.1:55956 Closing
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55970 Accepted
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55970 [200]: GET /api/admin/offices
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55970 Closing
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55982 Accepted
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55982 [200]: GET /api/admin/me
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55982 Closing
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55990 Accepted
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55990 [200]: GET /api/admin/teams
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:55990 Closing
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56006 Accepted
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56006 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56006 Closing
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56014 Accepted
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56014 [200]: GET /api/admin/staff
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56014 Closing
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56030 Accepted
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56030 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56030 Closing
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56046 Accepted
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56046 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 17:58:01 2026] 127.0.0.1:56046 Closing
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60704 Accepted
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60704 [200]: GET /api/admin/me
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60704 Closing
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60712 Accepted
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60712 [200]: GET /api/admin/offices
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60712 Closing
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60720 Accepted
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60720 [200]: GET /api/admin/teams
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60720 Closing
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60732 Accepted
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60748 Accepted
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60732 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60732 Closing
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60748 [200]: GET /api/admin/staff
+[Mon Apr 27 17:58:20 2026] 127.0.0.1:60748 Closing
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60764 Accepted
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60764 [200]: GET /api/admin/me
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60764 Closing
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60766 Accepted
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60780 Accepted
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60766 [200]: GET /api/admin/offices
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60766 Closing
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60780 [200]: GET /api/admin/teams
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60780 Closing
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60786 Accepted
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60786 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60786 Closing
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60792 Accepted
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60792 [200]: GET /api/admin/staff
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60792 Closing
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60806 Accepted
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60806 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60806 Closing
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60820 Accepted
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60820 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 17:58:21 2026] 127.0.0.1:60820 Closing
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51480 Accepted
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51486 Accepted
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51480 [200]: GET /api/admin/offices
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51480 Closing
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51500 Accepted
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51486 [200]: GET /api/admin/teams
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51486 Closing
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51500 [200]: GET /api/admin/me
+[Mon Apr 27 18:04:10 2026] 127.0.0.1:51500 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51508 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51524 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51508 [200]: GET /api/admin/staff
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51508 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51532 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51524 [200]: GET /api/admin/me
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51524 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51532 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51532 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51536 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51536 [200]: GET /api/admin/teams
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51536 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51546 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51546 [200]: GET /api/admin/offices
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51546 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51548 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51548 [200]: GET /api/admin/staff
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51548 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51556 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51556 [200]: GET /api/admin/leads?limit=500&offset=0
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51556 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51570 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51570 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51570 Closing
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51584 Accepted
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51584 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Mon Apr 27 18:04:11 2026] 127.0.0.1:51584 Closing
